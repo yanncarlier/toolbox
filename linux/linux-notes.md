@@ -2,6 +2,15 @@
 
 
 
+SSH config:
+
+```
+echo 'PasswordAuthentication no' >> /etc/ssh/sshd_config
+echo 'PermitRootLogin no' >> /etc/ssh/sshd_config
+
+sudo systemctl restart ssh
+```
+
 View SSH service logs:
 
 ```
